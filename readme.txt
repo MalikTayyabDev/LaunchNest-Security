@@ -5,7 +5,7 @@ Tags: security, firewall, malware scanning, two factor authentication, login sec
 Requires PHP: 7.4
 Requires at least: 5.3
 Tested up to: 7.1
-Stable tag: 1.7.5
+Stable tag: 1.8.0
 License: GPLv3 or later
 
 LaunchNest Security protects WordPress with firewall controls, login hardening, malware scanning, CVE virtual patches, supply-chain checks, and recovery tools.
@@ -47,6 +47,11 @@ Protections are designed to fail closed on malicious requests while keeping norm
 No plugin can guarantee 100% protection, especially if the hosting server itself is compromised. LaunchNest focuses on WordPress application-layer prevention, detection, and recovery.
 
 == Changelog ==
+
+= 1.8.0 =
+* File Manager Protection: block install, ZIP upload, activation, and REST routes for File Manager-related plugins
+* Command Center tab for enable/disable, custom blocked slugs, allowlist, and installed match status
+* Install-safe CVE and supply-chain signature markers (runtime assembly) for scanner-sensitive hosts
 
 = 1.7.5 =
 * Harden Guardian: snapshot before every preset, preflight compatibility notes, one-click Undo Harden

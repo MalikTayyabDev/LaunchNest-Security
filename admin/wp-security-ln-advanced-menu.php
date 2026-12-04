@@ -84,6 +84,10 @@ class LN_Security_LN_Advanced_Menu extends LN_Security_Admin_Menu {
 				'title' => __('Request Controls', 'launchnest-security'),
 				'render_callback' => array('LN_Admin_UI', 'render_request_controls'),
 			),
+			'file-manager-block' => array(
+				'title' => __('File Manager Block', 'launchnest-security'),
+				'render_callback' => array('LN_Admin_UI', 'render_file_manager_guard'),
+			),
 			'alerts' => array(
 				'title' => __('Security Alerts', 'launchnest-security'),
 				'render_callback' => array('LN_Admin_UI', 'render_alerts'),
@@ -133,6 +137,10 @@ class LN_Security_LN_Advanced_Menu extends LN_Security_Admin_Menu {
 			case 'save_request_controls':
 				LN_Request_Controls::save_settings(wp_unslash($_POST)); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
 				$this->show_msg_updated(__('Request control settings saved.', 'launchnest-security'));
+				break;
+			case 'save_file_manager_guard':
+				LN_File_Manager_Guard::save_settings(wp_unslash($_POST)); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+				$this->show_msg_updated(__('File Manager protection settings saved.', 'launchnest-security'));
 				break;
 			case 'clear_alerts':
 				LN_Security_Alerts::clear();

@@ -26,6 +26,7 @@ require_once __DIR__ . '/modules/class-ln-malware-scanner.php';
 require_once __DIR__ . '/modules/class-ln-admin-monitor.php';
 require_once __DIR__ . '/modules/class-ln-database-scanner.php';
 require_once __DIR__ . '/modules/class-ln-request-controls.php';
+require_once __DIR__ . '/modules/class-ln-file-manager-guard.php';
 require_once __DIR__ . '/modules/class-ln-safe-mode.php';
 require_once __DIR__ . '/modules/class-ln-scheduler.php';
 require_once __DIR__ . '/modules/class-ln-virtual-patch.php';
@@ -57,6 +58,7 @@ function ln_security_bootstrap() {
 	LN_Safe_Mode::init();
 	LN_Admin_Monitor::init();
 	LN_Request_Controls::init();
+	LN_File_Manager_Guard::init();
 	LN_Scheduler::init();
 	LN_Virtual_Patch::init();
 	LN_CVE_Patch_Pack::init();

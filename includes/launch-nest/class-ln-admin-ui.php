@@ -86,6 +86,10 @@ class LN_Admin_UI {
 				LN_Request_Controls::save_settings(wp_unslash($_POST)); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
 				self::notice('success', __('Request control settings saved.', 'launchnest-security'));
 				break;
+			case 'save_file_manager_guard':
+				LN_File_Manager_Guard::save_settings(wp_unslash($_POST)); // phpcs:ignore WordPress.Security.ValidatedSanitizedInput.InputNotSanitized
+				self::notice('success', __('File Manager protection settings saved.', 'launchnest-security'));
+				break;
 			case 'clear_alerts':
 				LN_Security_Alerts::clear();
 				self::notice('success', __('Security alerts cleared.', 'launchnest-security'));
@@ -373,6 +377,13 @@ class LN_Admin_UI {
 	public static function render_request_controls() {
 		self::view('advanced-request-controls', array(
 			'settings' => LN_Request_Controls::get_settings(),
+		));
+	}
+
+	public static function render_file_manager_guard() {
+		self::view('advanced-file-manager-guard', array(
+			'settings' => LN_File_Manager_Guard::get_settings(),
+			'installed_blocked' => LN_File_Manager_Guard::get_installed_blocked_plugins(),
 		));
 	}
 

@@ -2,7 +2,7 @@
 // @codingStandardsIgnoreStart
 /*
 Plugin Name: LaunchNest Security – Firewall & Advanced Protection
-Version: 1.7.6
+Version: 1.8.0
 Plugin URI: https://github.com/MalikTayyabDev/LaunchNest-Security
 Update URI: false
 Author: LaunchNest

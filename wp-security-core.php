@@ -8,7 +8,7 @@ if (!class_exists('LN_Security')) {
 
 	class LN_Security {
 
-		public $version = '1.7.6';
+		public $version = '1.8.0';
 
 		public $db_version = '2.1.5';
 
