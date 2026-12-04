@@ -18,7 +18,7 @@
 			printf(
 				/* translators: 1: Opening link & strong tags 2: closing link & strong tags */
 				esc_html__('You may also be interested in %1$sLaunchNest Security%2$s.', 'launchnest-security'),
-				'<strong><a href="https://launch-nest.com/pricing/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=firewall-tab-cta-for-premium&utm_creative_format=text" target="_blank">',
+				'<strong><a href="https://github.com/MalikTayyabDev/LaunchNest-Securitypricing/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=firewall-tab-cta-for-premium&utm_creative_format=text" target="_blank">',
 				'</a></strong>'
 			);
 		?>
@@ -49,7 +49,7 @@
 					printf(
 						/* translators: 1: Opening link tag 2: closing link tag */
 						esc_html__('%1$sPlease read the following message%2$s before activating this feature.', 'launchnest-security'),
-						'<a href="https://launch-nest.com/docs/security/protecting-your-website-against-brute-force-attacks/" target="_blank" rel="noopener noreferrer">',
+						'<a href="https://github.com/MalikTayyabDev/LaunchNest-Securitydocs/security/protecting-your-website-against-brute-force-attacks/" target="_blank" rel="noopener noreferrer">',
 						'</a>'
 					);
 					?>

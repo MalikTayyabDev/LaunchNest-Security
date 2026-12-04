@@ -54,10 +54,10 @@ class LN_Security_Simba_Two_Factor_Authentication_Plugin extends Simba_Two_Facto
 		$this->version = LN_SECURITY_VERSION;
 		$this->set_user_settings_page_slug(LNSEC_TWO_FACTOR_AUTH_MENU_SLUG);
 		
-		$this->set_plugin_translate_url('https://launch-nest.com/');
+		$this->set_plugin_translate_url('https://github.com/MalikTayyabDev/LaunchNest-Security');
 		$this->set_site_wide_administration_url(admin_url('admin.php?page=lnsec_settings&tab=two-factor-authentication'));
-		$this->set_premium_version_url(defined('LN_SECURITY_BRAND_URL') ? LN_SECURITY_BRAND_URL : 'https://launch-nest.com/');
-		$this->set_faq_url('https://launch-nest.com/');
+		$this->set_premium_version_url(defined('LN_SECURITY_BRAND_URL') ? LN_SECURITY_BRAND_URL : 'https://github.com/MalikTayyabDev/LaunchNest-Security');
+		$this->set_faq_url('https://github.com/MalikTayyabDev/LaunchNest-Security');
 		parent::__construct();
 	}
 	

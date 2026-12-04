@@ -1,6 +1,6 @@
 # Security Policy
 
-If you believe you have found a security issue in LaunchNest Security, report it to **solutions@launch-nest.com**.
+If you believe you have found a security issue in LaunchNest Security, report it via the GitHub repository’s security advisory / issues channel.
 
 Please include:
 

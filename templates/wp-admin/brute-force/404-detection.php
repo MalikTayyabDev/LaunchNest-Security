@@ -33,7 +33,7 @@
 		printf(
 			/* translators: 1: Opening link tag 2: closing link tag */
 			esc_html__('You may also be interested in %1$sLaunchNest Security%2$s.', 'launchnest-security'),
-			'<strong><a href="https://launch-nest.com/pricing/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=premium-cta-on-brute-force-tab&utm_creative_format=text" target="_blank">',
+			'<strong><a href="https://github.com/MalikTayyabDev/LaunchNest-Securitypricing/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=premium-cta-on-brute-force-tab&utm_creative_format=text" target="_blank">',
 			'</a></strong>'
 		);
 		echo '<br>';

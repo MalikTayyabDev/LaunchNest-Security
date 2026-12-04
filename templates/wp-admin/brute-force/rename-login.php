@@ -42,7 +42,7 @@ $ln_security->include_template('wp-admin/brute-force/partials/rename-login-notic
 			<div class="aio_orange_box">
 				<?php
 				/* translators: %s: Notes URL.  */
-				echo '<p>' . esc_html__('This feature can lock you out of admin if it doesn\'t work correctly on your site.', 'launchnest-security') . ' '. sprintf(esc_html__('Before activating this feature, you must read the following %s.', 'launchnest-security'), '<a href="https://launch-nest.com/docs/security/how-to/protecting-your-website-against-brute-force-attacks/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=you-must-read-this-to-activate-rename-login-feature&utm_creative_format=text#using-intermediate-and-advanced-features" target="_blank">' . esc_html__('message', 'launchnest-security').'</a>') . '</p>';
+				echo '<p>' . esc_html__('This feature can lock you out of admin if it doesn\'t work correctly on your site.', 'launchnest-security') . ' '. sprintf(esc_html__('Before activating this feature, you must read the following %s.', 'launchnest-security'), '<a href="https://github.com/MalikTayyabDev/LaunchNest-Securitydocs/security/how-to/protecting-your-website-against-brute-force-attacks/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=you-must-read-this-to-activate-rename-login-feature&utm_creative_format=text#using-intermediate-and-advanced-features" target="_blank">' . esc_html__('message', 'launchnest-security').'</a>') . '</p>';
 				echo '<p>' . esc_html__("Note: If you are hosting your site on WPEngine or a provider which performs server caching, you will need to ask the host support people to NOT cache your renamed login page.", 'launchnest-security') . '</p>';
 				?>
 			</div>

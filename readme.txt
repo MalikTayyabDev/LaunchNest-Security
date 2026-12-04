@@ -1,6 +1,6 @@
 === LaunchNest Security – Firewall & Advanced Protection ===
 Contributors: LaunchNest
-Donate link: https://launch-nest.com/
+Donate link: https://github.com/MalikTayyabDev/LaunchNest-Security
 Tags: security, firewall, malware scanning, two factor authentication, login security, launchnest
 Requires PHP: 7.4
 Requires at least: 5.3
@@ -14,7 +14,7 @@ LaunchNest Security protects WordPress with firewall controls, login hardening, 
 
 ### LAUNCHNEST SECURITY
 
-[LaunchNest Security](https://launch-nest.com/) is a WordPress security suite for SaaS and business sites.
+[LaunchNest Security](https://github.com/MalikTayyabDev/LaunchNest-Security) is a WordPress security suite for SaaS and business sites.
 
 It includes:
 
@@ -26,7 +26,7 @@ It includes:
 * Admin monitoring, database scanning, quarantine, and alerts
 * Safe Mode emergency unlock so protections never brick admin access
 
-Support: solutions@launch-nest.com
+Support: open an issue on the GitHub repository.
 
 == Installation ==
 
@@ -38,7 +38,7 @@ Support: solutions@launch-nest.com
 == Frequently Asked Questions ==
 
 = Where do I get support? =
-Email solutions@launch-nest.com or visit https://launch-nest.com/
+Open an issue on https://github.com/MalikTayyabDev/LaunchNest-Security
 
 = Will this slow down my site? =
 Protections are designed to fail closed on malicious requests while keeping normal traffic fast. Use Safe Mode if you ever need a temporary recovery window.

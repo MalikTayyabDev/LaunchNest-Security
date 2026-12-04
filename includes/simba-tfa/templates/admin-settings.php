@@ -208,7 +208,7 @@ if (!defined('ABSPATH')) die('Access denied.');
 
 	<h2><?php esc_html_e('Translations', 'all-in-one-wp-security-and-firewall'); ?></h2>
 	<p>
-		<?php esc_html_e('LaunchNest Security includes formerly Premium two-factor features at no extra cost. For community translations, use your preferred WordPress localization workflow or contact solutions@launch-nest.com.', 'all-in-one-wp-security-and-firewall'); ?>
+		<?php esc_html_e('LaunchNest Security includes formerly Premium two-factor features at no extra cost. For community translations, use your preferred WordPress localization workflow or open a GitHub issue.', 'all-in-one-wp-security-and-firewall'); ?>
 		<br>
 	</p>
 

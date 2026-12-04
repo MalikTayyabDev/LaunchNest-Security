@@ -21,7 +21,7 @@
 								printf(
 									/* translators: 1: Opening link tag 2: closing link tag */
 									esc_html__('For more information, check the %1$sdocumentation%2$s', 'launchnest-security'),
-									'<a target="_blank" href="https://launch-nest.com/docs/security/how-to/disabling-rss-and-atom-feeds/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=php-rules-faq&utm_creative_format=text">',
+									'<a target="_blank" href="https://github.com/MalikTayyabDev/LaunchNest-Securitydocs/security/how-to/disabling-rss-and-atom-feeds/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=php-rules-faq&utm_creative_format=text">',
 									'</a>',
 								);
 								echo '<span>';

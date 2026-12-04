@@ -33,7 +33,7 @@ Loop: **Protect · Prove · Recover**.
 | Colors | Navy `#0B1F3A`, Gold `#B89421` |
 | Theme CSS | `css/launch-nest-theme.css` |
 
-Brand constants live in `includes/launch-nest/brand.php`. **Do not paste marketing site URLs into skills, rules, AGENTS.md, or new docs.** Prefer helpers like `ln_security_brand_name()`.
+Brand constants live in `includes/launch-nest/brand.php`. Public project home is the GitHub repository. **Never hardcode a legacy marketing domain or matching support email** in code or AI docs. Prefer helpers like `ln_security_brand_name()`.
 
 Formerly premium gates are unlocked (`LN_SECURITY_NOADS_B`). Do not reintroduce upsells.
 

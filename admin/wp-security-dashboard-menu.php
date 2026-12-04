@@ -359,7 +359,7 @@ class LN_Security_Dashboard_Menu extends LN_Security_Admin_Menu {
 		<p><a href="https://x.com/LaunchNestWP" target="_blank"><?php esc_html_e('Follow us on', 'launchnest-security');?> X</a>
 		</p>
 		<p>
-			<a href="https://x.com/intent/tweet?url=https://launch-nest.com/&text=I%20use%20LaunchNest%20Security%20to%20protect%20WordPress."
+			<a href="https://x.com/intent/tweet?url=https://github.com/MalikTayyabDev/LaunchNest-Security&text=I%20use%20LaunchNest%20Security%20to%20protect%20WordPress."
 			target="_blank" class="aio_tweet_link"><?php esc_html_e('Post to X', 'launchnest-security');?></a>
 		</p>
 		<p>
@@ -372,7 +372,7 @@ class LN_Security_Dashboard_Menu extends LN_Security_Admin_Menu {
 	public function widget_know_developers() {
 		?>
 		<p><?php esc_html_e('Wanna know more about the developers behind this plugin?', 'launchnest-security');?></p>
-		<p><a href="https://launch-nest.com/" target="_blank" rel="noopener noreferrer">LaunchNest</a></p>
+		<p><a href="https://github.com/MalikTayyabDev/LaunchNest-Security" target="_blank" rel="noopener noreferrer">LaunchNest</a></p>
 		<?php
 	}
 

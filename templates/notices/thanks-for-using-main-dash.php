@@ -6,7 +6,7 @@
 	<h3><?php esc_html_e('Thank you for using LaunchNest Security!', 'launchnest-security'); ?></h3>
 
 	<?php // phpcs:ignore PluginCheck.CodeAnalysis.ImageFunctions.NonEnqueuedImage -- Image does not have an attachment number. Cannot use image attachment API. ?>
-	<a href="<?php echo esc_url(defined('LN_SECURITY_BRAND_URL') ? LN_SECURITY_BRAND_URL : 'https://launch-nest.com/'); ?>">
+	<a href="<?php echo esc_url(defined('LN_SECURITY_BRAND_URL') ? LN_SECURITY_BRAND_URL : 'https://github.com/MalikTayyabDev/LaunchNest-Security'); ?>">
 		<img id="ln-notice-logo" alt="LaunchNest Security" src="<?php echo esc_url(LN_SECURITY_URL) . '/images/plugin-logos/ln-logo.svg'; ?>">
 	</a>
 
@@ -18,8 +18,8 @@
 			<a class="button button-primary" href="<?php echo esc_url(admin_url('admin.php?page=' . LNSEC_ADVANCED_MENU_SLUG)); ?>">
 				<?php esc_html_e('Open Advanced Security', 'launchnest-security'); ?>
 			</a>
-			<a class="button button-secondary" href="<?php echo esc_url(defined('LN_SECURITY_BRAND_URL') ? LN_SECURITY_BRAND_URL : 'https://launch-nest.com/'); ?>" target="_blank" rel="noopener noreferrer">
-				<?php esc_html_e('Visit launch-nest.com', 'launchnest-security'); ?>
+			<a class="button button-secondary" href="<?php echo esc_url(defined('LN_SECURITY_BRAND_URL') ? LN_SECURITY_BRAND_URL : 'https://github.com/MalikTayyabDev/LaunchNest-Security'); ?>" target="_blank" rel="noopener noreferrer">
+				<?php esc_html_e('View on GitHub', 'launchnest-security'); ?>
 			</a>
 		</p>
 	</div>

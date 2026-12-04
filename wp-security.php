@@ -3,10 +3,10 @@
 /*
 Plugin Name: LaunchNest Security – Firewall & Advanced Protection
 Version: 1.7.6
-Plugin URI: https://launch-nest.com/
+Plugin URI: https://github.com/MalikTayyabDev/LaunchNest-Security
 Update URI: false
 Author: LaunchNest
-Author URI: https://launch-nest.com/
+Author URI: https://github.com/MalikTayyabDev/LaunchNest-Security
 Description: LaunchNest Security hardens WordPress with firewall controls, login protection, malware scanning, admin monitoring, database inspection, and advanced request limits.
 Text Domain: launchnest-security
 Domain Path: /languages

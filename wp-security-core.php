@@ -182,7 +182,7 @@ if (!class_exists('LN_Security')) {
 			define('LNSEC_TBL_DEBUG_LOG', $base_prefix . 'ln_debug_log');
 			define('LNSEC_TBL_LOGGED_IN_USERS', $base_prefix . 'ln_logged_in_users');
 
-			if (!defined('LN_UPDRAFT_CONNECT_URL')) define('LN_UPDRAFT_CONNECT_URL', 'https://launch-nest.com');
+			if (!defined('LN_UPDRAFT_CONNECT_URL')) define('LN_UPDRAFT_CONNECT_URL', '');
 		}
 
 		/**

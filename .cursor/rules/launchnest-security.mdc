@@ -32,7 +32,7 @@ For any non-trivial change, read `.cursor/skills/launchnest-security-platform/SK
 3. Recommended/Maximum → Harden Guardian preflight + snapshot; Undo Harden must work.
 4. Safe Mode unlock path must remain reachable.
 5. No AIOS/All In One branding in user-visible strings you add.
-6. No marketing site URLs in new AI docs, skills, rules, or AGENTS content you author.
+6. No legacy marketing domain (or matching support emails) in code or AI docs — public home is the GitHub repository only.
 7. No exploit code, attack PoCs, or offensive payloads.
 
 ## UX invariants

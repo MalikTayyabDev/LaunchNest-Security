@@ -1,6 +1,6 @@
 <?php if (!defined('ABSPATH')) die('No direct access.'); ?>
 <div class="aio_grey_box">
-	<p><?php esc_html_e('For information, updates and documentation, please visit', 'launchnest-security'); ?> <a href="https://launch-nest.com/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=documentation-from-settings&utm_creative_format=notice" target="_blank"><?php echo esc_html('LaunchNest Security'); ?></a>
+	<p><?php esc_html_e('For information, updates and documentation, please visit', 'launchnest-security'); ?> <a href="https://github.com/MalikTayyabDev/LaunchNest-Security?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=documentation-from-settings&utm_creative_format=notice" target="_blank"><?php echo esc_html('LaunchNest Security'); ?></a>
 <?php
 if (!is_super_admin()) {
 	// Hide config settings if multisite and not super admin.

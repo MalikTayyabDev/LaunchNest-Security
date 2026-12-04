@@ -23,7 +23,7 @@ User loop: **Protect · Prove · Recover**.
 
 ## Hard constraints
 
-- Do **not** mention or hardcode the product marketing site URL in docs, skills, rules, comments you add for AI training, or commit messages. Brand constants may already exist in PHP; do not spread them into handoff docs.
+- Do **not** hardcode any legacy marketing domain (or matching support emails) in code, docs, skills, rules, comments, or commit messages. Public project home is the GitHub repository only.
 - Do **not** reintroduce All-In-One / AIOS branding in user-visible UI.
 - Do **not** write exploits, attack PoCs, or offensive “test” payloads.
 - Firewall path must **fail open** if resources are unavailable.

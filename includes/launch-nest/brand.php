@@ -22,11 +22,11 @@ if (!defined('LN_SECURITY_BRAND_SLUG')) {
 }
 
 if (!defined('LN_SECURITY_BRAND_URL')) {
-	define('LN_SECURITY_BRAND_URL', 'https://launch-nest.com/');
+	define('LN_SECURITY_BRAND_URL', 'https://github.com/MalikTayyabDev/LaunchNest-Security');
 }
 
-if (!defined('LN_SECURITY_BRAND_SUPPORT_EMAIL')) {
-	define('LN_SECURITY_BRAND_SUPPORT_EMAIL', 'solutions@launch-nest.com');
+	if (!defined('LN_SECURITY_BRAND_SUPPORT_EMAIL')) {
+	define('LN_SECURITY_BRAND_SUPPORT_EMAIL', '');
 }
 
 if (!defined('LN_SECURITY_BRAND_AUTHOR')) {

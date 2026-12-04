@@ -19,7 +19,7 @@
 			<th scope="row"><label for="ln_updraft_terms"><?php esc_html_e('Terms and conditions', 'launchnest-security'); ?>:</label></th>
 			<td>
 				<input id="ln_updraft_terms" type="checkbox" name="ln_updraft_terms" value="1">
-				<a href="https://launch-nest.com/privacy" target="_blank"><?php esc_html_e('I consent to launch-nest.com account terms and policies', 'launchnest-security'); ?></a>
+				<a href="https://github.com/MalikTayyabDev/LaunchNest-Security" target="_blank" rel="noopener noreferrer"><?php esc_html_e('I consent to the project terms and policies', 'launchnest-security'); ?></a>
 			</td>
 		</tr>
 		<tr valign="top" id="ln_updraft_two_factor_row" style="display: none;">

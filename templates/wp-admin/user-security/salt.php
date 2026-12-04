@@ -9,7 +9,7 @@
 		<form action="" method="POST" id="ln-enable-salt-postfix-form">
 			<div class="aio_blue_box">
 				<?php
-				echo '<p>'.esc_html__('WordPress "salts" are secret phrases which are combined with user passwords when those passwords are stored, with the end result that they become much harder for an attacker to crack even if he managed to steal the database of your website.', 'launchnest-security').' <a href="https://launch-nest.com/blog/wordpress-salts-security-added-to-ln-free-and-premium/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=salts-security-info&utm_creative_format=text" target="_blank">'.esc_html__('Learn more about WordPress Salts.', 'launchnest-security').'</a></p>';
+				echo '<p>'.esc_html__('WordPress "salts" are secret phrases which are combined with user passwords when those passwords are stored, with the end result that they become much harder for an attacker to crack even if he managed to steal the database of your website.', 'launchnest-security').' <a href="https://github.com/MalikTayyabDev/LaunchNest-Securityblog/wordpress-salts-security-added-to-ln-free-and-premium/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=salts-security-info&utm_creative_format=text" target="_blank">'.esc_html__('Learn more about WordPress Salts.', 'launchnest-security').'</a></p>';
 				?>
 			</div>
 			<div class="aio_orange_box">

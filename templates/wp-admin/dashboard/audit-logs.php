@@ -110,7 +110,7 @@
 											'utm_campaign' => 'paac-free-audit-log',
 											'utm_creative_format'  => 'button',
 										),
-										'https://launch-nest.com/pricing/'
+										'https://github.com/MalikTayyabDev/LaunchNest-Securitypricing/'
 									);
 									?>
 									<a class="button button-primary" href="<?php echo esc_url($ln_premium_item_audit_bubble_link); ?>" target="_blank" rel="noopener">

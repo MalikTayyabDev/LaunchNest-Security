@@ -433,8 +433,8 @@ class LN_Security_Admin_Init {
 			esc_html__('We really appreciate your support!', 'launchnest-security'),
 			'<strong>LaunchNest Security</strong>',
 			'<span style="color:#B89421">&starf;&starf;&starf;&starf;&starf;</span>',
-			'<a href="https://launch-nest.com/" target="_blank">LaunchNest</a>',
-			'<a href="mailto:solutions@launch-nest.com" target="_blank">solutions@launch-nest.com</a>'
+			'<a href="https://wordpress.org/support/plugin/launchnest-security/" target="_blank">WordPress.org</a>',
+			'<a href="https://github.com/MalikTayyabDev/LaunchNest-Security" target="_blank">GitHub</a>'
 		);
 		return $message;
 	}

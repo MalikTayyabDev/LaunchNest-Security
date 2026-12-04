@@ -10,7 +10,7 @@
 	</p>
 </div>
 <div class="aio_yellow_box">
-	<p><a href="https://launch-nest.com/docs/security/how-to/protecting-your-website-against-brute-force-attacks/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=tutorial-on-brute-force-prevention&utm_creative_format=text#how-to-use-cookie-based-brute-force-login-attack-prevention-feature" target="_blank">
+	<p><a href="https://github.com/MalikTayyabDev/LaunchNest-Securitydocs/security/how-to/protecting-your-website-against-brute-force-attacks/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=tutorial-on-brute-force-prevention&utm_creative_format=text#how-to-use-cookie-based-brute-force-login-attack-prevention-feature" target="_blank">
 	<?php esc_html_e('Read our tutorial on how to use the cookie-based brute force prevention feature', 'launchnest-security'); ?></a></p>	
 </div>
 <?php
@@ -30,7 +30,7 @@
 			<div class="aio_orange_box">
 				<p>
 				<?php /* translators: %s: Notes link. */ ?>
-				<?php echo esc_html__('This feature can lock you out of admin if it doesn\'t work correctly on your site.', 'launchnest-security').' ' . sprintf(esc_html__('Before activating this feature, please read the following %s.', 'launchnest-security'), '<a href="https://launch-nest.com/docs/security/how-to/protecting-your-website-against-brute-force-attacks/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=you-must-read-this-to-activate-brute-force-login-prevention-feature&utm_creative_format=text#using-intermediate-and-advanced-features" target="_blank">' . esc_html__('message', 'launchnest-security') . '</a>'); ?>
+				<?php echo esc_html__('This feature can lock you out of admin if it doesn\'t work correctly on your site.', 'launchnest-security').' ' . sprintf(esc_html__('Before activating this feature, please read the following %s.', 'launchnest-security'), '<a href="https://github.com/MalikTayyabDev/LaunchNest-Securitydocs/security/how-to/protecting-your-website-against-brute-force-attacks/?utm_source=ln-plugin&utm_medium=referral&utm_campaign=paac&utm_content=you-must-read-this-to-activate-brute-force-login-prevention-feature&utm_creative_format=text#using-intermediate-and-advanced-features" target="_blank">' . esc_html__('message', 'launchnest-security') . '</a>'); ?>
 				</p>
 			</div>
 			<div id="cookie-test-result-div">

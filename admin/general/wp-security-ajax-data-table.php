@@ -570,7 +570,7 @@ class LN_Security_Ajax_Data_Table {
 									'utm_campaign' => 'paac-free-malware-scanner',
 									'utm_creative_format'  => 'tag',
 								),
-								'https://launch-nest.com/pricing/'
+								'https://github.com/MalikTayyabDev/LaunchNest-Securitypricing/'
 							);
 
 							echo '<div class="ln-selector-premium-item" value="'.esc_attr($name).'" aria-disabled="true">';
@@ -591,7 +591,7 @@ class LN_Security_Ajax_Data_Table {
 								'utm_campaign' => 'paac-free-malware-scanner',
 								'utm_creative_format'  => 'text',
 							),
-							'https://launch-nest.com/pricing/'
+							'https://github.com/MalikTayyabDev/LaunchNest-Securitypricing/'
 						);
 
 						echo '<div class="ln-selector-premium-item ln-selector-premium-upsell">';
