@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" width="40" height="40" role="img" aria-label="LaunchNest Security">
+	<!-- Light plate + gold mark for navy hero / shell headers -->
+	<rect width="40" height="40" rx="10" fill="rgba(255,255,255,0.12)" stroke="#B89421" stroke-width="1.5"/>
+	<path fill="#B89421" d="M20 8c-6.6 0-12 5.4-12 12s5.4 12 12 12 12-5.4 12-12-5.4-12-12-12zm0 3.3c1.4 0 2.6.6 3.4 1.5L20 19.8l-3.4-7c.8-.9 2-1.5 3.4-1.5zm-6 3.4 4.4 9c-2.2-.6-3.9-2.4-4.4-4.7V14.7zm12 0v4.3c-.5 2.3-2.2 4.1-4.4 4.7l4.4-9zM20 28.7c-1.8 0-3.4-.7-4.6-1.7l2.3-4.6h4.7l2.3 4.6c-1.2 1-2.8 1.7-4.7 1.7z"/>
+</svg>

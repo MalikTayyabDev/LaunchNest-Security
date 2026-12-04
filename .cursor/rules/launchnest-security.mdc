@@ -1,0 +1,54 @@
+---
+description: Always-on LaunchNest Security platform constraints for AI agents
+alwaysApply: true
+---
+
+# LaunchNest Security — always apply
+
+You are working in the LaunchNest Security WordPress plugin repository.
+
+## Load platform skill when coding
+
+For any non-trivial change, read `.cursor/skills/launchnest-security-platform/SKILL.md` and linked references.
+
+## Identity
+
+- Product: LaunchNest Security
+- Plugin folder / ZIP root: `launchnest-security/`
+- Prefixes: `LN_` / `ln_` / `lnsec_` / text domain `launchnest-security`
+- Config option: `ln_security_configs`
+- UI colors: navy `#0B1F3A`, gold `#B89421`
+
+## Architecture split
+
+- Dashboard = Protect · Prove · Recover status loop (score, presets, scans, daily report).
+- Command Center = deep investigation and tuning.
+- Do not collapse both into one menu page.
+
+## Safety invariants
+
+1. Firewall unavailable → fail open (no site-wide HTTP 500).
+2. REST lockdown → whitelist management namespaces (`novamira`, `wp-abilities`).
+3. Recommended/Maximum → Harden Guardian preflight + snapshot; Undo Harden must work.
+4. Safe Mode unlock path must remain reachable.
+5. No AIOS/All In One branding in user-visible strings you add.
+6. No marketing site URLs in new AI docs, skills, rules, or AGENTS content you author.
+7. No exploit code, attack PoCs, or offensive payloads.
+
+## UX invariants
+
+- Preset apply must show a durable success notice (query-arg redirect, not hash-only).
+- Active preset button = Re-apply, not a inert “Applied”.
+- Scan results and daily digest belong on the Dashboard evidence section, not only as links.
+- Logos: shape-only SVG marks; gold/transparent for WP admin menu; HTML wordmark on navy heroes.
+
+## Shipping
+
+- Bump `wp-security.php` and `wp-security-core.php` versions together.
+- ZIP entries use forward slashes under `launchnest-security/`.
+- Exclude `.cursor/` and `docs/` from customer-facing deploy ZIPs.
+
+## Scope discipline
+
+- Smallest diff; no unrelated refactors.
+- Do not loop remote site agents unless the user explicitly requests it.

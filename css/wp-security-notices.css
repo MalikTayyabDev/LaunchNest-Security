@@ -1,0 +1,151 @@
+/* CSS for adverts */
+
+.ln_notice_container {
+	height: auto;
+	overflow: hidden;
+}
+
+.ln_review_notice_container {
+	padding: 12px 0;
+	display: flex;
+	align-items: flex-start;
+}
+
+.ln_review_notice_container .ln_advert_content_right h4 {
+	margin: 5px 0 8px 0;
+}
+
+.ln_review_notice_container .ln_advert_content_right p {
+	margin-top: 0;
+}
+
+.ln_advert_button_container {
+	margin: 12px 0 0 0;
+	display: flex;
+	align-items: center;
+}
+
+.ln_advert_button_container .ln_notice_link {
+	margin-left: 8px;
+	text-decoration: none;
+	font-size: 13px;
+}
+
+.ln_advert_button_container .ln_notice_link:last-of-type {
+	margin: 0 0 3px 10px;
+}
+
+.ln_advert_content_left {
+	float: none;
+	width: 65px;
+	padding-top: 9px;
+	margin-right: 9px;
+}
+
+.ln_advert_content_left_extra {
+	margin-right: 12px;
+}
+
+.updraft_advert_content_left img {
+	min-height: 72px;
+	min-width: 72px;
+}
+
+.ln_advert_content_right {
+	float: none;
+	width: auto;
+	overflow: hidden;
+	font-size: 16px;
+}
+
+.updraft_advert_content_right p {
+	font-size: 16px !important;
+}
+
+.ln_advert_bottom {
+	margin: 10px 0;
+	padding: 10px;
+	font-size: 140%;
+	background-color: rgb(255, 255, 255);
+	border-color: #E6DB55;
+	border: 1px solid;
+	border-radius: 4px;
+}
+
+.ln_advert_dismiss {
+	float: right;
+	font-size: 13px;
+	font-weight: normal;
+}
+
+h3.ln_advert_heading {
+	margin-top: 5px !important;
+	margin-bottom: 5px !important;
+}
+
+h4.ln_advert_heading {
+	margin-top: 2px !important;
+	margin-bottom: 3px !important;
+}
+
+.ln_center_content {
+	text-align: center;
+	margin-bottom: 5px;
+}
+
+.ln_text_center {
+	text-align: center;
+}
+
+#ln-dashnotice #ln-dashnotice_wrapper ul {
+	list-style: disc inside;
+	text-indent: -18px;
+	margin-left: 18px;
+}
+
+@media screen and (min-width: 560px) {
+
+	.ln_advert_content_left, .ln_advert_content_left_extra {
+		float: left;
+	}
+
+}
+
+@media screen and (max-width: 560px) {
+
+	.ln_advert_button_container {
+		display: block;
+	}
+	
+	.ln_advert_button_container a.button,
+	.ln_advert_button_container a.ln_notice_link {
+		display: block;
+		margin: 0 0 8px 0;
+		text-align: center;
+	}
+
+}
+
+#ln-notice-logo {
+	border: 0;
+	float: right;
+	width: 150px;
+	height: auto;
+	margin-right: 10px;
+	margin-top: 10px;
+}
+
+@media (min-width: 768px) {
+	
+	#ln-notice-logo {
+		width: 250px;
+		height: auto;
+		margin-right: 40px;
+		margin-top: 40px;
+	}
+
+}
+
+.notice p, div.error p {
+	padding: 2px;
+}

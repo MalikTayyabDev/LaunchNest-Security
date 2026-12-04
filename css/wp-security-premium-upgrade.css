@@ -1,0 +1,241 @@
+.ln_col {
+	display: block;
+	float: left;
+	margin: 1% 0 1% 1%;
+}
+
+.ln_col:first-child {
+	margin-left: 0;
+}
+
+.ln_half_width {
+	width: 48%;
+}
+
+@media screen and (max-width: 768px) {
+
+	.ln_col {
+		margin: 1% 0;
+	}
+
+	.ln_half_width {
+		width: 100%;
+	}
+
+}
+
+img.addons {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	margin-bottom: 20px;
+	max-width: 40%;
+	max-height: 100%;
+}
+
+.postbox.ln-tab-postbox {
+	padding: 25px;
+}
+
+.ln-plugin-family__plugins {
+	display: -ms-flexbox;
+	display: flex; /* phpcs:ignore Squiz.CSS.DuplicateStyleDefinition.Found -- first definition is for IE */
+	-ms-flex-wrap: wrap;
+	flex-wrap: wrap;
+	padding-left: 1px;
+	padding-bottom: 1px;
+}
+
+.ln-plugin-family__plugin {
+	-ms-flex: auto;
+	flex: auto;
+	width: 100%;
+	padding: 30px;
+	box-sizing: border-box;
+	border: 1px solid #E3E4E7;
+	margin-left: -1px;
+	margin-bottom: -1px;
+}
+
+@media (min-width: 782px) {
+
+	.ln-plugin-family__plugin {
+		width: 50%;
+	}
+
+	.ln-plugin-family__free .ln-plugin-family__plugin {
+		width: 100%;
+	}
+
+}
+
+@media (max-width: 1300px) {
+
+	.ln-plugin-family__free .ln-plugin-family__plugin {
+		width: 50%;
+	}
+
+}
+
+@media (max-width: 782px) {
+
+	.ln-plugin-family__free .ln-plugin-family__plugin {
+		width: 100%;
+	}
+
+}
+
+.ln_feature_cont {
+	width: 64.5%;
+}
+
+.ln_plugin_family_cont {
+	width: 34.5%;
+}
+
+@media (max-width: 1300px) {
+
+	.ln_feature_cont,
+	.ln_plugin_family_cont {
+		width: 100%;
+		float: none;
+		margin: 0;
+	}
+
+}
+
+.ln_feature_cont header,
+.ln_plugin_family_cont header {
+	padding: 20px;
+}
+
+@media (max-width: 1300px) {
+
+	.ln_feature_cont header,
+	.ln_plugin_family_cont header {
+		padding: 40px;
+	}
+
+}
+
+.ln_feature_cont header p,
+.ln_plugin_family_cont header p {
+	margin-bottom: 0;
+}
+
+.ln_feat_table,
+.ln_feat_table td {
+	border: 0;
+	border-collapse: collapse;
+	background-color: #FFF;
+	font-size: 120%;
+	text-align: center;
+}
+
+.ln_feat_table td {
+	border: 1px solid #F1F1F1;
+	border-bottom-width: 4px;
+	padding: 15px;
+}
+
+.ln_feat_table td:nth-child(2),
+.ln_feat_table td:nth-child(3) {
+	background: rgba(241, 241, 241, 0.38);
+}
+
+.ln_feat_table p {
+	padding: 0 10px;
+	margin: 5px 0;
+	font-size: 13px;
+}
+
+.ln_feat_table h4 {
+	padding-left: 10px;
+	margin: 5px 0;
+}
+
+.ln_feat_table .dashicons {
+	width: 25px;
+	height: 25px;
+	font-size: 25px;
+	line-height: 1;
+}
+
+.ln_feat_table .dashicons-yes {
+	color: #008000;
+}
+
+.ln_feat_table .dashicons-no-alt {
+	color: #FD0000;
+}
+
+.ln_feat_table tr td.ln-feature-text {
+	text-align: left;
+}
+
+.ln_feat_table tr.ln-main-feature-row td {
+	background: #F1F1F1;
+	border-bottom-color: #FAFAFA;
+}
+
+.ln-premium-image {
+	display: none;
+}
+
+@media screen and (min-width: 720px) {
+
+	.ln-premium-image {
+		display: block;
+		float: left;
+		padding: 16px 18px;
+		width: 64px;
+		height: auto;
+	}
+
+}
+
+@media screen and (min-width: 1220px) {
+
+	.ln_feat_table td:nth-child(2),
+	.ln_feat_table td:nth-child(3) {
+		width: 110px;
+	}
+
+}
+
+.other-plugin-title {
+	text-decoration: none;
+}
+
+@media screen and (max-width: 782px) {
+
+	table.ln_feat_table {
+		display: block;
+	}
+
+	table.ln_feat_table tr {
+		display: -ms-flexbox;
+		display: flex; /* phpcs:ignore Squiz.CSS.DuplicateStyleDefinition.Found -- first definition is for IE */
+		-ms-flex-wrap: wrap;
+		flex-wrap: wrap;
+	}
+
+	table.ln_feat_table td {
+		display: block;
+	}
+
+	table.ln_feat_table td:first-child {
+		width: 100%;
+		border-bottom: 0;
+	}
+
+	table.ln_feat_table td:not(:first-child) {
+		width: 50%;
+		box-sizing: border-box;
+	}
+
+	table.ln_feat_table td:first-child:empty {
+		display: none;
+	}
+
+}

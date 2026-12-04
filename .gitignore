@@ -1,0 +1,25 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+*.log
+
+# Dependencies / build caches (keep vendor — WordPress plugins ship it)
+node_modules/
+
+# Local env / secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Archives / local ship artifacts
+*.zip
+
+# Optional local tooling noise
+.superdesign/
+agent-transcripts/
+terminals/
